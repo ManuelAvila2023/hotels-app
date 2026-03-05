@@ -1,4 +1,4 @@
-process.loadEnvFile();
+try { process.loadEnvFile(); } catch (_) {}
 
 const ENV = process.env.ENV || process.env.NODE_ENV || 'development';
 
