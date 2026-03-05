@@ -1,0 +1,30 @@
+{
+  "name": "api-express",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --env-file=.env node_modules/jest/bin/jest.js --forceExit --runInBand"
+  },
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "streamifier": "^0.1.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@swc/jest": "^0.2.39",
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
+  }
+}
